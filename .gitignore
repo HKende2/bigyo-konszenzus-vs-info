@@ -16,8 +16,8 @@ results/figures/*.jpg
 results/figures/*.svg
 results/tables/*.csv
 results/tables/*.xlsx
-reports/*.txt
-reports/*.json
+results/reports/*.txt
+results/reports/*.json
 
 # OS/editor
 .DS_Store
